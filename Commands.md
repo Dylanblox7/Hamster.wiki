@@ -19,8 +19,8 @@ _Moderation/Server Administration Commands:_
 * !mute @Someone <reason> -  Mutes the user specified with the given reason. ‘logs’ txt channel is required to use this command, and you must have a role called ‘muted’ 
 
 YouTube Music Commands:
-!add <youtubelink> - will add [youtubelink] to the queue
-!play <songname>- will play [songname] in the voice channel
-!queue - will say the current queue
-!skip - will skip the current song 
+* !add <youtubelink> - will add [youtubelink] to the queue
+* !play <songname>- will play [songname] in the voice channel
+* !queue - will say the current queue
+* !skip - will skip the current song 
  
