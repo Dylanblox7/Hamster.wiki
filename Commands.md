@@ -21,6 +21,8 @@ _Moderation/Server Administration Commands:_
 * !mute @Someone <reason> -  Mutes the user specified with the given reason. ‘logs’ txt channel is required to use this command, and you must have a role called ‘muted’
 * !announcement <string/text> - A custom embedded announcement built in through the bot. Announces what you say after the bot, works with links and mentioning within <string/text> 
 * !purge [@user (optional)] <number> - Either clears a users messages or the general server messages, 2-100 max purge.
+* !tableflip - Flips a table!
+* !unflip - Unflips the table, put that back!
 
 YouTube Music Commands:
 * !add <youtubelink> - Will add [youtubelink] to the queue.
