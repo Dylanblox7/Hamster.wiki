@@ -1,0 +1,1 @@
+Add the bot to your discord: https://discordapp.com/oauth2/authorize?=&client_id=330044809651814412&scope=bot&permissions=510737470%60%60%60
