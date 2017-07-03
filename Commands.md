@@ -17,6 +17,7 @@ _Misc/Fun Commands_
 * h!tableflip - Flips a table!
 * h!unflip - Unflips the table, put that back!
 * h!f - Press f to pay respect!
+* h!authorinfo - Gives info about the bots authors/creators.
 
 _Moderation/Server Administration Commands:_
 
