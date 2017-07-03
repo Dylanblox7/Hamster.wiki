@@ -7,7 +7,9 @@ _Misc/Fun Commands_
 * h!russianroulette - Randomly generated odds, will you win or die at the gun?
 * h!ship <user> <user> - Ships two or more users and gives a randomly generated match outcome,  or you can just say its “meant to be”.
 * h!8ball <question> - Gives a random 8ball answer!
-* h!authorinfo - Bot will respond with info on bots author.
+* h!botinfo - Bot will respond with info on bot.
+* h!serverinfo - Bot will respond with info about the current server.
+* h!info - Bot will respond with info about your discord acc.
 * h!ping - Bot will respond with pong! <time it took to respond>.
 * h!coinflip - Bot will respond with heads or tails.
 * h!lenny - Does a lenny face!
