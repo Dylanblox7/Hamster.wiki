@@ -1,7 +1,11 @@
 _Misc/Fun Commands_
 * h!meme [NEW] - Grabs a random meme for your enjoyment.
+* h!addition *numbers* e.g. h!addition 5 2 Bot Output = 7 - Addition command, works like eval except able to be used by any normal user.
+h!divide *numbers* e.g. h!divide 6 2 Bot Output = 3 - Divide command, works like eval except able to be used by any normal user.
+h!multiply *numbers* e.g. h!multiply 5 2 Bot Output = 10 - Multiplication command, works like eval except able to be used by any normal user.
+* h!userinfo <user> - This command is different from h!info because it gives/retrieves another users info.
 * h!roll - Rolls a random number 0-100, completely randomized.
-* h!invite - Sends a invite to invite the beloved hamster-commie hybrid bot to your server!
+* h!invite - Sends a invite to invite the beloved hamster-robot hybrid bot to your server!
 * h!say <text> - bot will respond with <text>
 * h!tableflip - Does a table flip!
 * h!unflip - Unflips the table, put that back!
@@ -30,12 +34,13 @@ _Moderation/Server Administration Commands:_
 * h!purge [@user (optional)] <number> - Either clears a users messages or the general server messages, 2-100 max purge.
 * h!softban [user] - Bans and then unbans a user to purge all their messages.
 
-YouTube Music Commands:
+YouTube Music Commands: (This command is in beta testing/test build so it is not up to par to the final expected version, come back to the commands list later and expect to see more from youtube music cmds.)
 * h!add <youtubelink> - Will add [youtubelink] to the queue.
 * h!play <songname>- will play [songname] in the voice channel.
 * h!queue - Will say the current queue.
 * h!skip - Will skip the current song.
  
-NSFW Commands:
+NSFW Commands: (These commands are in beta testing our database and our homemade API, so expect bugs and errors, contact us on discord if their is something making this command complicated/unusable to the average user.
 
 * h!nsfw - Posts a image or gif that is nsfw. 18+ or mature audiences only.
+* h!hentai - Posts a image or gif of hentai, 18+ or mature audiences only.
