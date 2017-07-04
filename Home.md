@@ -11,6 +11,5 @@ https://discord.gg/fA8nfmw
 Check out our commands tab on this wiki for info about commands and stuff.
 
 Milestones:
-
-_* We have reached 20 servers on our discord bot 🎉🎉_
-_* We have reached 30+ commands 🎉🎉_
+* We have reached 20 servers on our discord bot 🎉🎉
+* We have reached 30+ commands 🎉🎉
