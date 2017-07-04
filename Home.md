@@ -9,3 +9,8 @@ If you like what we do, feel free to let us know @ our dedicated discord server!
 https://discord.gg/fA8nfmw
 
 Check out our commands tab on this wiki for info about commands and stuff.
+
+Milestones:
+
+We have reached 20 servers on our discord bot 🎉🎉
+We have reached 30+ commands 🎉🎉
