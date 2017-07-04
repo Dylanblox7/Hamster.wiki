@@ -3,3 +3,5 @@ Through my time developing Hamster bot, I made a eval command! Everything was da
 
 Of course their is other issues with eval but I will not get to those today!
 Do you have any questions about eval or how it works? You can read the discord js libraries if that does you any good.
+
+As this message is obvious some people don't know about the dangers of it and why I don't allow everyone to use eval, I saw some people jealous on a server about my eval command so I wanted to spread awareness about the risk.
