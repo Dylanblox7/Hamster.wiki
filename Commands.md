@@ -1,4 +1,5 @@
 _Misc/Fun Commands_
+* h!meme [NEW] - Grabs a random meme for your enjoyment.
 * h!roll - Rolls a random number 0-100, completely randomized.
 * h!invite - Sends a invite to invite the beloved hamster-commie hybrid bot to your server!
 * h!say <text> - bot will respond with <text>
@@ -27,6 +28,7 @@ _Moderation/Server Administration Commands:_
 * h!mute @Someone <reason> -  Mutes the user specified with the given reason. ‘logs’ txt channel is required to use this command, and you must have a role called ‘muted’
 * h!announcement <string/text> - A custom embedded announcement built in through the bot. Announces what you say after the bot, works with links and mentioning within <string/text> 
 * h!purge [@user (optional)] <number> - Either clears a users messages or the general server messages, 2-100 max purge.
+* h!softban [user] - Bans and then unbans a user to purge all their messages.
 
 YouTube Music Commands:
 * h!add <youtubelink> - Will add [youtubelink] to the queue.
@@ -34,3 +36,6 @@ YouTube Music Commands:
 * h!queue - Will say the current queue.
 * h!skip - Will skip the current song.
  
+NSFW Commands:
+
+* h!nsfw - Posts a image or gif that is nsfw. 18+ or mature audiences only.
