@@ -1,5 +1,6 @@
 _Misc/Fun Commands_
 * h!meme [NEW] - Grabs a random meme for your enjoyment.
+* h!nick [NEW] - Changes the nickname for the bot, e.g. transitioning from Hamster Bot > Hammy 
 * h!addition *numbers* e.g. h!addition 5 2 Bot Output = 7 - Addition command, works like eval except able to be used by any normal user.
 h!divide *numbers* e.g. h!divide 6 2 Bot Output = 3 - Divide command, works like eval except able to be used by any normal user.
 h!multiply *numbers* e.g. h!multiply 5 2 Bot Output = 10 - Multiplication command, works like eval except able to be used by any normal user.
