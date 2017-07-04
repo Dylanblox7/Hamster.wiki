@@ -3,6 +3,7 @@ _Misc/Fun Commands_
 * h!addition *numbers* e.g. h!addition 5 2 Bot Output = 7 - Addition command, works like eval except able to be used by any normal user.
 h!divide *numbers* e.g. h!divide 6 2 Bot Output = 3 - Divide command, works like eval except able to be used by any normal user.
 h!multiply *numbers* e.g. h!multiply 5 2 Bot Output = 10 - Multiplication command, works like eval except able to be used by any normal user.
+h!subtract *numbers* e.g. h!subtract 5 2 Bot Output = 3 - Subtraction command, works like eval except able to be used by any normal user.
 * h!userinfo <user> - This command is different from h!info because it gives/retrieves another users info.
 * h!roll - Rolls a random number 0-100, completely randomized.
 * h!invite - Sends a invite to invite the beloved hamster-robot hybrid bot to your server!
