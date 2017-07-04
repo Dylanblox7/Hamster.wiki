@@ -23,7 +23,8 @@ h!subtract *numbers* e.g. h!subtract 5 2 Bot Output = 3 - Subtraction command, w
 * h!tableflip - Flips a table!
 * h!unflip - Unflips the table, put that back!
 * h!f - Press f to pay respect!
-* h!authorinfo - Gives info about the bots authors/creators.
+* h!contactinfo - Gives contact info about the bots authors/creators.
+* h!uptime - Gives info on the uptime of the bot, specifically when it was last restarted.
 
 _Moderation/Server Administration Commands:_
 
