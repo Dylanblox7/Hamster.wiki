@@ -27,9 +27,8 @@ h!subtract *numbers* e.g. h!subtract 5 2 Bot Output = 3 - Subtraction command, w
 * h!f - Press f to pay respect!
 * h!contactinfo - Gives contact info about the bots authors/creators.
 * h!uptime - Gives info on the uptime of the bot, specifically when it was last restarted.
-
+* h!botstatus - Tells you if the bots online or not, mainly used by devs to check if commands are working properly.
 _Moderation/Server Administration Commands:_
-
 * h!warn @Someone <reason> -  Mutes the user specified with the given reason. ‘logs’ txt channel is required to use this command. @everyone
 * h!ban @Someone <reason> - Ban the user specified with the given reason. ‘logs’ txt channel is required to use this command. @everyone 
 * h!kick @Someone <reason> - Kick the user specified with the given reason. ‘Logs’ txy channel is required to use this command 
