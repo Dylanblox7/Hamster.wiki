@@ -3,6 +3,7 @@ _Misc/Fun Commands_
 * h!nick [NEW] - Changes the nickname for the bot, e.g. transitioning from Hamster Bot > Hammy 
 * h!addition *numbers* e.g. h!addition 5 2 Bot Output = 7 - Addition command, works like eval except able to be used by any normal user.
 * h!cb [message to bot] - Clever Bot API integration makes the bot have a scarily realistic personality.
+
 h!divide *numbers* e.g. h!divide 6 2 Bot Output = 3 - Divide command, works like eval except able to be used by any normal user.
 h!multiply *numbers* e.g. h!multiply 5 2 Bot Output = 10 - Multiplication command, works like eval except able to be used by any normal user.
 h!subtract *numbers* e.g. h!subtract 5 2 Bot Output = 3 - Subtraction command, works like eval except able to be used by any normal user.
