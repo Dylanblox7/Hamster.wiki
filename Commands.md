@@ -2,7 +2,7 @@
 _Misc/Fun Commands_
 * h!meme [NEW] - Grabs a random meme for your enjoyment.
 
-* h!imgur [gallery id] [NEW] - Grabs a imgur gallery for you, must specify the id of the gallery, e.g. h!imgur CaFyB outputs http://imgur.com/gallery/CaFyB
+* h!imgur [query] [NEW] - Searches imgur for you, must specify the id of the gallery, e.g. h!imgur [memes] searches memes.
 
 * h!level Gives you your level with Robot Hamsters progressive leveling system.
 
