@@ -68,11 +68,12 @@ _Misc/Fun Commands_
 * h!uptime - Gives info on the uptime of the bot, specifically when it was last restarted.
 
 * h!botstatus - Tells you if the bots online or not, mainly used by devs to check if commands are working properly.
+
 _Moderation/Server Administration Commands:_
 
-* h!warn @Someone <reason> -  Mutes the user specified with the given reason. ‘logs’ txt channel is required to use this command. @everyone
+* h!warn @Someone <reason> -  Mutes the user specified with the given reason. ‘logs’ txt channel is required to use this command.
 
-* h!ban @Someone <reason> - Ban the user specified with the given reason. ‘logs’ txt channel is required to use this command. @everyone 
+* h!ban @Someone <reason> - Ban the user specified with the given reason. ‘logs’ txt channel is required to use this command.
 
 * h!kick @Someone <reason> - Kick the user specified with the given reason. ‘Logs’ txy channel is required to use this command 
 
