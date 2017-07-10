@@ -3,7 +3,7 @@ _Misc/Fun Commands_
 
 * h!meme [NEW] - Grabs a random meme for your enjoyment.
 
-* h!imgur [query] [NEW] - Searches imgur for you, must specify the id of the gallery, e.g. h!imgur [memes] searches memes.
+* h!imgur [query] [NEW] - Searches imgur for you, must give what you want it to search.
 
 * h!lyrics [Artist] [Song Name] - Will give lyrics to a song of your choice as long as it's on genius.
 
