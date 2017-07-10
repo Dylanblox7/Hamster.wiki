@@ -1,8 +1,13 @@
 
 _Misc/Fun Commands_
+
 * h!meme [NEW] - Grabs a random meme for your enjoyment.
 
 * h!imgur [query] [NEW] - Searches imgur for you, must specify the id of the gallery, e.g. h!imgur [memes] searches memes.
+
+* h!lyrics [Artist] [Song Name] - Will give lyrics to a song of your choice as long as it's on genius.
+
+* h!roblox [username] - Will retrieve the ROBLOX username of your choice.
 
 * h!level Gives you your level with Robot Hamsters progressive leveling system.
 
@@ -64,6 +69,7 @@ _Misc/Fun Commands_
 
 * h!botstatus - Tells you if the bots online or not, mainly used by devs to check if commands are working properly.
 _Moderation/Server Administration Commands:_
+
 * h!warn @Someone <reason> -  Mutes the user specified with the given reason. ‘logs’ txt channel is required to use this command. @everyone
 
 * h!ban @Someone <reason> - Ban the user specified with the given reason. ‘logs’ txt channel is required to use this command. @everyone 
