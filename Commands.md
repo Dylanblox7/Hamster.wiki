@@ -2,6 +2,12 @@
 _Misc/Fun Commands_
 * h!meme [NEW] - Grabs a random meme for your enjoyment.
 
+* h!imgur [gallery id] [NEW] - Grabs a imgur gallery for you, must specify the id of the gallery, e.g. h!imgur CaFyB outputs http://imgur.com/gallery/CaFyB
+
+* h!level Gives you your level with Robot Hamsters progressive leveling system.
+
+* h!lmgtfy [query] is for people when they ask a stupid question, do lmgtfy and let google answer it for them.
+
 * h!nick [NEW] - Changes the nickname for the bot, e.g. transitioning from Hamster Bot > Hammy 
 
 * h!addition *numbers* e.g. h!addition 5 2 Bot Output = 7 - Addition command, works like eval except able to be used by any normal user.
