@@ -1,6 +1,8 @@
 
 _Misc/Fun Commands_
 
+* h!donate - This command is for the generous people!
+
 * h!meme [NEW] - Grabs a random meme for your enjoyment.
 
 * h!imgur [query] [NEW] - Searches imgur for you, must give what you want it to search.
