@@ -7,6 +7,10 @@ _Misc/Fun Commands_
 
 * h!lyrics [Artist] [Song Name] - Will give lyrics to a song of your choice as long as it's on genius.
 
+* h!doggo - Gives a cute photo of a doggo to the user.
+
+* h!urban [query] - Gives definition from urban dictionary
+
 * h!roblox [username] - Will retrieve the ROBLOX username of your choice.
 
 * h!level Gives you your level with Robot Hamsters progressive leveling system.
