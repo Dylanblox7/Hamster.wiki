@@ -1,6 +1,10 @@
 
 _Misc/Fun Commands_
 
+* h!rps [rock/paper/scissors (choice)] - Will make you go against the bot.
+
+* h!wiki [pagename] - Will send you a link to a wikipedia page.
+
 * h!donate - This command is for the generous people!
 
 * h!meme [NEW] - Grabs a random meme for your enjoyment.
