@@ -19,8 +19,6 @@ _Misc/Fun Commands_
 
 * h!roblox [username] - Will retrieve the ROBLOX username of your choice.
 
-* h!level Gives you your level with Robot Hamsters progressive leveling system.
-
 * h!lmgtfy [query] is for people when they ask a stupid question, do lmgtfy and let google answer it for them.
 
 * h!nick [NEW] - Changes the nickname for the bot, e.g. transitioning from Hamster Bot > Hammy 
@@ -109,3 +107,8 @@ NSFW Commands: (These commands are in beta testing our database and our homemade
 * h!nsfw - Posts a image or gif that is nsfw. 18+ or mature audiences only. You MUST have a channel spelled exactly like this 'nsfw', all nfsw commands if not in nsfw will redirect over to nsfw.
 
 * h!hentai - Posts a image or gif of hentai, 18+ or mature audiences only. You MUST have a channel spelled exactly like this 'nsfw', all nfsw commands if not in nsfw will redirect over to nsfw.
+
+Level Related Commands:
+
+* h!level Gives you your level with Robot Hamsters progressive leveling system.
+* h!dailyxp Gives you free xp daily (250) [only able to use every 24 hours]
