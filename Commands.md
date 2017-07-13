@@ -107,7 +107,9 @@ NSFW Commands: (These commands are in beta testing our database and our homemade
 * h!nsfw - Posts a image or gif that is nsfw. 18+ or mature audiences only. Must be in a channel with NSFW enabled.
 
 * h!hentai - Posts a image or gif of hentai, 18+ or mature audiences only. Must be in a channel with NSFW enabled.
+
 Level Related Commands:
 
 * h!level Gives you your level with Robot Hamsters progressive leveling system.
+
 * h!dailyxp Gives you free xp daily (250) [only able to use every 24 hours]
