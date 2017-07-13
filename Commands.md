@@ -104,10 +104,9 @@ YouTube Music Commands: (This command is in beta testing/test build so it is not
  
 NSFW Commands: (These commands are in beta testing our database and our homemade API, so expect bugs and errors, contact us on discord if their is something making this command complicated/unusable to the average user.
 
-* h!nsfw - Posts a image or gif that is nsfw. 18+ or mature audiences only. You MUST have a channel spelled exactly like this 'nsfw', all nfsw commands if not in nsfw will redirect over to nsfw.
+* h!nsfw - Posts a image or gif that is nsfw. 18+ or mature audiences only. Must be in a channel with NSFW enabled.
 
-* h!hentai - Posts a image or gif of hentai, 18+ or mature audiences only. You MUST have a channel spelled exactly like this 'nsfw', all nfsw commands if not in nsfw will redirect over to nsfw.
-
+* h!hentai - Posts a image or gif of hentai, 18+ or mature audiences only. Must be in a channel with NSFW enabled.
 Level Related Commands:
 
 * h!level Gives you your level with Robot Hamsters progressive leveling system.
