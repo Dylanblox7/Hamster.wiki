@@ -81,7 +81,7 @@
 
 * h!botstatus - Tells you if the bots online or not, mainly used by devs to check if commands are working properly.
 
-_ 🐹Moderation/Server Administration Commands: 🐹_
+ 🐹__Moderation/Server Administration Commands:__ 🐹
 
 * h!warn @Someone <reason> -  Mutes the user specified with the given reason. ‘logs’ txt channel is required to use this command.
 
@@ -106,13 +106,13 @@ YouTube Music Commands: (This command is in beta testing/test build so it is not
 
 * h!skip - Will skip the current song.
  
-🐹 NSFW Commands 🐹: (These commands are in beta testing our database and our homemade API, so expect bugs and errors, contact us on discord if their is something making this command complicated/unusable to the average user.
+🐹 __NSFW Commands__ 🐹: (These commands are in beta testing our database and our homemade API, so expect bugs and errors, contact us on discord if their is something making this command complicated/unusable to the average user.
 
 * h!nsfw - Posts a image or gif that is nsfw. 18+ or mature audiences only. Must be in a channel with NSFW enabled.
 
 * h!hentai - Posts a image or gif of hentai, 18+ or mature audiences only. Must be in a channel with NSFW enabled.
 
-🐹 Level Related Commands 🐹:
+🐹 __Level Related Commands__ 🐹:
 
 * h!level Gives you your level with Robot Hamsters progressive leveling system.
 
