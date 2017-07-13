@@ -3,6 +3,10 @@ _Misc/Fun Commands_
 
 * h!rps [rock/paper/scissors (choice)] - Will make you go against the bot.
 
+* h!wur - Play a game of would you rather
+
+* h!poll - Create a poll! (Administrator Only)
+
 * h!wiki [pagename] - Will send you a link to a wikipedia page.
 
 * h!donate - This command is for the generous people!
